@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #2f3349b3;
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  width: fit-content;
+}
+
+
+.icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+
+
+.text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+
+
+.value {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+.arrow {
+  font-size: 12px;
+  margin-left: auto;
+  color: white;
+}
+
+.input{
+  
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 14px;
+
+}

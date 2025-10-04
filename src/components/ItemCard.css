@@ -1,0 +1,102 @@
+img {
+  height: 3rem;
+}
+
+.card-container {
+  background-color: #323648;
+  padding: 1rem;
+  min-width: 100%;
+}
+.detail-btn {
+  background-color: #35394b;
+  padding: 0.5rem;
+  height: 2.5rem;
+  color: #91939d;
+}
+.btn-container {
+  display: flex;
+  justify-content: space-around;
+}
+.btn-container button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+.add-btn {
+  background-color: #5762d5;
+  padding: 0.5rem;
+  color: #fafafa;
+  height: 2.5rem;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+.add-btn svg {
+  background-color: #454da8;
+  padding: 4px;
+}
+.description-container p {
+  color: #91939d;
+  font-size: 0.7rem;
+}
+.name-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+input {
+  background-color: #373e54;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-size: 1.2rem;
+  width: 80px;
+  text-align: center;
+}
+input:focus {
+  outline: none;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}
+
+.green-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #3ee5b6;
+  border-radius: 50%;
+}
+
+.stock-label {
+  padding: 4px 12px;
+  border: 1px solid #3ee5b6;
+  border-radius: 6px;
+  color: #3ee5b6;
+  font-size: 12px;
+  background-color: transparent;
+  font-weight:100
+}
+
+.on-sale-container{
+    display:flex;
+    align-items: center;
+    gap: 0.3rem
+}
+.on-sale-container p{
+font-size: 14px
+}
+.former-price {
+  text-decoration: line-through;
+  text-decoration-color: red;
+  color: #91939d
+}
+.price-container{
+    display:flex;
+    gap: 0.5rem
+}
+.head-container{
+    display:flex;
+    flex-wrap: wrap
+}

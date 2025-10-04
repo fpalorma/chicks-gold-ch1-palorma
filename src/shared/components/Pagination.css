@@ -1,0 +1,39 @@
+.pagination-container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.pagination-page {
+  background: none;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pagination-page.active {
+  background-color: #5a61f6;
+}
+
+.pagination-arrow {
+  border: 1px solid #5a61f6;
+  border-radius: 4px;
+  background: none;
+  color: #5a61f6;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.pagination-arrow:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-ellipsis {
+  color: white;
+  padding: 0 4px;
+}

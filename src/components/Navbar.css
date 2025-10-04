@@ -1,0 +1,65 @@
+.navbar {
+  background-color: #303141;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0.5rem 1rem;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  position: fixed
+}
+.chicks-logo {
+  max-height: 40px;
+  height: auto;
+}
+
+.divider {
+  width: 1px;
+  background: #ccc;
+  height: 33px;
+}
+ul {
+  color: white;
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+.nav-items li:hover {
+  text-decoration: underline;
+}
+li {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+.sign-in-btn {
+  background: #37da97;
+  padding: 10px;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  margin: 4px;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.sign-in-btn:hover {
+    background: #3ee5b6;
+}
+.menu-icon{
+  display:none
+}
+@media (max-width: 1300px) {
+  ul {
+    display: none;
+  }
+  .divider {
+    display: none;
+  }
+  .menu-icon {
+    display: block;
+    background-color: #303141;
+    border:none
+  }
+}
